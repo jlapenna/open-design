@@ -18,9 +18,8 @@ Repository-maintainer context under `.agents/skills/` is separate from packaged
 functional `skills/` and rendering `design-templates/`; source upkeep must not
 silently add a product capability or broaden the runtime prompt.
 
-Use the packageManager-selected pnpm and the supported Node runtime. Run
-`pnpm guard` and `pnpm typecheck` before ready delivery, plus package-scoped
-checks for changed behavior. Root aggregate test/build aliases are forbidden.
+Use the packageManager-selected pnpm and the supported Node runtime. Before
+marking work ready, follow the [validation strategy](../../../AGENTS.md#validation-strategy).
 Use the existing tools-dev suite for an authorized journey and mocks for agent
 stream changes; avoid unrequested provider spend. A guard/typecheck does not
 prove a desktop journey, packaged updater, live agent or provider integration.
